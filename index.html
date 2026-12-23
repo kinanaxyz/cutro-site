@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cutly — Fast Offline Video Editor for iPhone &amp; iPad</title>
+  <meta name="description" content="Trim, split, merge, watermark, and export 4K 60fps videos completely offline on iPhone and iPad. No account, no cloud upload, no forced watermark.">
+  <style>
+    :root { --bg:#141414; --card:#1C1C1C; --elevated:#262626; --border:rgba(255,255,255,.10); --text:#F5F5F7; --muted:#A1A1A6; --accent:#87F5C7; --accent-ink:#091B14; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"SF Pro Rounded","SF Pro Text",system-ui,sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
+    .wrap { max-width:860px; margin:0 auto; padding:40px 20px 64px; }
+    header { display:flex; align-items:center; justify-content:space-between; gap:16px; flex-wrap:wrap; margin-bottom:44px; }
+    .brand { display:flex; align-items:center; gap:10px; font-weight:700; font-size:20px; letter-spacing:-.02em; text-decoration:none; color:var(--text); }
+    .mark { width:34px; height:34px; border-radius:9px; background:var(--elevated); border:1px solid var(--border); display:grid; place-items:center; }
+    nav { display:flex; gap:18px; }
+    nav a { color:var(--muted); text-decoration:none; font-size:14px; font-weight:500; }
+    nav a:hover { color:var(--text); }
+    .hero { padding:36px 28px; border-radius:20px; background:linear-gradient(155deg,#1E2623 0%,#181818 55%,#141414 100%); border:1px solid var(--border); margin-bottom:24px; }
+    .badge { display:inline-block; padding:5px 11px; border-radius:8px; background:rgba(135,245,199,.12); color:var(--accent); font-size:12px; font-weight:600; margin-bottom:16px; }
+    h1 { font-size:clamp(30px,5vw,44px); line-height:1.12; letter-spacing:-.03em; margin:0 0 14px; }
+    .lead { font-size:17px; color:var(--muted); margin:0 0 24px; max-width:600px; }
+    .actions { display:flex; flex-wrap:wrap; gap:12px; }
+    .btn { display:inline-block; padding:12px 18px; border-radius:12px; text-decoration:none; font-weight:600; font-size:14px; }
+    .btn-primary { background:var(--accent); color:var(--accent-ink); }
+    .btn-secondary { background:var(--elevated); color:var(--text); border:1px solid var(--border); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:14px; margin-top:20px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:20px; }
+    .card h2 { font-size:16px; margin:0 0 8px; letter-spacing:-.01em; }
+    .card p { font-size:14px; color:var(--muted); margin:0; }
+    footer { margin-top:44px; padding-top:20px; border-top:1px solid var(--border); display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; font-size:13px; color:var(--muted); }
+    footer a { color:var(--muted); text-decoration:none; }
+    footer a:hover { color:var(--text); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="./">
+        <span class="mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+            <rect x="2" y="6" width="14" height="3.6" rx="1.8" fill="#fff"/>
+            <rect x="7" y="11" width="15" height="3.6" rx="1.8" fill="#fff"/>
+            <rect x="4" y="16" width="12" height="3.6" rx="1.8" fill="#fff"/>
+            <circle cx="12" cy="3.5" r="2" stroke="#87F5C7" stroke-width="1.6"/>
+            <rect x="11.2" y="5" width="1.6" height="16.5" rx=".8" fill="#87F5C7"/>
+          </svg>
+        </span>
+        Cutly
+      </a>
+      <nav>
+        <a href="./support/">Support</a>
+        <a href="./privacy/">Privacy Policy</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <span class="badge">100% Offline &amp; Private</span>
+      <h1>Trim, Split, Merge &amp; Brand Video in Seconds.</h1>
+      <p class="lead">Cutly is a fast, clean video editor for iPhone and iPad with zero accounts, zero cloud uploads, and crisp MP4 exports up to 4K 60 fps.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="./support/">Get Support</a>
+        <a class="btn btn-secondary" href="./privacy/">Read Privacy Policy</a>
+      </div>
+    </section>
+
+    <div class="grid">
+      <div class="card">
+        <h2>Frame-Accurate Editing</h2>
+        <p>Trim, split, merge, and reorder clips smoothly by holding and dragging on the timeline, with pinch-to-zoom, pan, and rotation right on the preview canvas.</p>
+      </div>
+      <div class="card">
+        <h2>Custom Logo Watermark</h2>
+        <p>Add your own transparent PNG or Photos logo with smart background knockout (Cutout, Ink, Glass) and magnetic corner snapping—or switch Off for a clean export.</p>
+      </div>
+      <div class="card">
+        <h2>Sound &amp; Voiceover</h2>
+        <p>Mute clip audio in one tap, detach sound onto independent waveform tracks, import MP3/M4A/WAV/AAC music, and record voiceovers with auto-ducking.</p>
+      </div>
+      <div class="card">
+        <h2>Looks, Transitions &amp; 4K</h2>
+        <p>Explore 20 animated transitions, 16 color looks, 12 visual effects with Before/After previews, timeline titles, and crisp 4K 60fps HEVC or H.264 exports.</p>
+      </div>
+    </div>
+
+    <footer>
+      <span>&copy; 2026 Mohamed Fakiri · Cutly</span>
+      <span><a href="mailto:kinanalabs@gmail.com">kinanalabs@gmail.com</a> · <a href="./privacy/">Privacy</a> · <a href="./support/">Support</a></span>
+    </footer>
+  </div>
+</body>
+</html>
